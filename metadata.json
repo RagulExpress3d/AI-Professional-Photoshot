@@ -1,0 +1,7 @@
+{
+  "name": "Persona AI Headshot Studio",
+  "description": "Transform casual selfies into professional studio-quality headshots using Gemini 2.5 Flash Image. Choose from corporate, tech, or outdoor styles and refine with custom text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
